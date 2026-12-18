@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            14559 Commits
+                            14580 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="145.05922261366356" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="145.05922261366356" y="0" width="95.3015752855129" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="240.36079789917648" y="0" width="92.99354229899345" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="333.3543401981699" y="0" width="48.971907911868705" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="382.3262481100386" y="0" width="36.94423165874724" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="419.27047976878583" y="0" width="16.269650471350854" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="435.5401302401367" y="0" width="16.149161130503916" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="451.6892913706406" y="0" width="8.310708629359407" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="144.6946871773587" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="144.6946871773587" y="0" width="95.92046686832569" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="240.61515404568436" y="0" width="92.75984849514768" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="333.37500254083204" y="0" width="48.91803048320038" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="382.2930330240324" y="0" width="36.947130787256135" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="419.24016381128854" y="0" width="16.36143435301186" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="435.6015981643004" y="0" width="16.10857810935852" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="451.71017627365893" y="0" width="8.28982372634104" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -238,7 +238,7 @@
                                 Java
                             </div>
                             <small>
-                                <div>31.53%</div>
+                                <div>31.46%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -249,7 +249,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>20.22%</div>
+                                <div>20.17%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -271,7 +271,7 @@
                                 PHP
                             </div>
                             <small>
-                                <div>3.51%</div>
+                                <div>3.5%</div>
                             </small>
                         </div>
                     </section>
@@ -284,7 +284,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>20.72%</div>
+                                <div>20.85%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -295,7 +295,7 @@
                                 HTML
                             </div>
                             <small>
-                                <div>10.65%</div>
+                                <div>10.63%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -306,7 +306,7 @@
                                 CSS
                             </div>
                             <small>
-                                <div>3.54%</div>
+                                <div>3.56%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -317,7 +317,7 @@
                                 Shell
                             </div>
                             <small>
-                                <div>1.81%</div>
+                                <div>1.8%</div>
                             </small>
                         </div>
                     </section>
@@ -398,8 +398,8 @@
                             10
                         </div>
                         <div class="entry">
-                            <span class="value">1</span>
-                            <div class="bar" style="height: 5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <span class="value"></span>
+                            <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                             11
                         </div>
                         <div class="entry">
@@ -413,8 +413,8 @@
                             13
                         </div>
                         <div class="entry">
-                            <span class="value">3</span>
-                            <div class="bar" style="height: 15px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <span class="value">2</span>
+                            <div class="bar" style="height: 10px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                             14
                         </div>
                         <div class="entry">
@@ -428,8 +428,8 @@
                             16
                         </div>
                         <div class="entry">
-                            <span class="value">4</span>
-                            <div class="bar" style="height: 20px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <span class="value">5</span>
+                            <div class="bar" style="height: 25px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                             17
                         </div>
                         <div class="entry">
@@ -453,8 +453,8 @@
                             21
                         </div>
                         <div class="entry">
-                            <span class="value">3</span>
-                            <div class="bar" style="height: 15px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <span class="value">4</span>
+                            <div class="bar" style="height: 20px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                             22
                         </div>
                         <div class="entry">
@@ -489,18 +489,18 @@
                                 Wed
                             </div>
                             <div class="entry">
-                                <span class="value">3</span>
-                                <div class="bar" style="height: 5.357142857142857px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <span class="value">5</span>
+                                <div class="bar" style="height: 8.928571428571429px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 Thu
                             </div>
                             <div class="entry">
-                                <span class="value">14</span>
-                                <div class="bar" style="height: 25px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                                <span class="value">13</span>
+                                <div class="bar" style="height: 23.214285714285715px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                                 Fri
                             </div>
                             <div class="entry">
-                                <span class="value">14</span>
-                                <div class="bar" style="height: 25px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                                <span class="value">13</span>
+                                <div class="bar" style="height: 23.214285714285715px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                                 Sat
                             </div>
                         </div>
@@ -749,7 +749,7 @@
                                 <div class="title">
                                     <span class="prefix">Super</span>
                                     developer
-                                    <span class="gh">ranked 552k out of 265m users</span>
+                                    <span class="gh">ranked 552k out of 264m users</span>
                                     <div class="value-wrapper">
                                         <div class="value">72</div>
                                     </div>
